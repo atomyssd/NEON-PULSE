@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON PULSE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <header class="header-top">
+            <div class="logo">NEON PULSE</div>
+            <div class="time-btns">
+                <button class="t-btn" data-time="15">15s</button>
+                <button class="t-btn active" data-time="30">30s</button>
+                <button class="t-btn" data-time="60">60s</button>
+            </div>
+        </header>
+
+        <section class="stats-bar">
+            <div class="stat-item">time: <span id="timer">30</span></div>
+            <div class="stat-item">wpm: <span id="wpm">0</span></div>
+        </section>
+
+        <section class="text-box">
+            <div id="quote-display">Initializing system...</div>
+        </section>
+
+        <section class="input-area">
+            <input type="text" id="quote-input" placeholder="TYPE HERE..." autocomplete="off">
+        </section>
+
+        <footer class="footer-controls">
+            <button class="ctrl-btn" id="restart-btn">restart</button>
+        </footer>
+    </div>
+
+    <div id="result-screen">
+        <div class="result-content">
+            <div class="result-label">RESULTS</div>
+            <div class="final-score" id="final-wpm">0</div>
+            <!-- <div class="result-sub"></div> -->
+            <button class="retry-btn">RETRY</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
